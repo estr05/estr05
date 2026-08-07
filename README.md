@@ -119,10 +119,6 @@ Cuando no estoy programando, disfruto escribir, leer y explorar nuevas ideas rel
 
 También creo que una buena sesión de programación siempre mejora con una taza de café.
 
----
-
-## 📊 GitHub
-
 <!-- Puedes reemplazar "TU_USUARIO" por tu usuario de GitHub -->
 ## 📊 GitHub
 
