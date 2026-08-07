@@ -1,34 +1,141 @@
-# ¡Hola! Soy Neyser Estrada 👋
+# 👋 ¡Hola! Soy Neyser Estrada
 
-Soy estudiante de **Desarrollo de Software Multiplataforma** en la Universidad Tecnológica de la Selva, actualmente realizando mis estadías profesionales en **Teknologix** (San Cristóbal de las Casas).
-
-Para mí, el desarrollo de software es como una **tabla de la verdad**; una herramienta poderosa que sirve para validar razonamientos y descomponer la lógica hasta dejarla desnuda. Siento que el uso de algoritmos nos da la oportunidad de razonar lo que hacemos a base de prueba y error, creando un pseudocódigo que nos ayuda a comprender lo que sucede a nuestro alrededor.
-
-### 🚀 Lo que construyo y cómo lo hago
-
-*   💻 **Backend y Lógica:** Trabajo estructurando el lado que no se ve, pero que sostiene todo (PostgreSQL, MySQL, Firebird, Supabase) y gestionando el despliegue de aplicaciones (Docker, Railway).
-*   🏢 **Proyecto ArrendaOco:** Desarrollando una plataforma web y móvil para rentas de propiedades, integrando mapas, generación de contratos y conexiones a bases de datos.
-*   🛠️ **Construyendo soluciones:** Disfruto buscar el "porqué" de las cosas. Implemento herramientas como Tailscale para gestionar redes y optimizar entornos, siempre buscando la manera de hacer que el sistema fluya.
-*   🐧 **Entornos y Sistemas Operativos:** Soy un aprendiz constante. Trabajo diariamente en entornos dual-boot y me sigo sumergiendo en el ecosistema Linux (Fedora, Ubuntu Server).
-
-### 🎓 Certificaciones y Aprendizaje
-
-*   **Vibe Coding: De forma responsable** - Udemy.
-*   **Cursor con Python: desarrollo inteligente con IA** - Santander Open Academy.
-*   **Curador de datos** - Fundación Carlos Slim.
-*   **Python Programming Fundamentals** - Microsoft / Coursera.
-*   **Certificado de finalización en Python** - Santander Open Academy.
-*   **Bachillerato General con formación en TIC** - COBACH.
-
-### ☕ Más allá del código
-
-*   ✍️ Disfruto de la escritura creativa, la poesía y de plasmar en letras lo que transita por mi mente. 
-*   ☕ Para mí, un buen momento frente al teclado siempre debe estar acompañado del aroma de un buen café recién hecho.
-
-### 📫 Conecta conmigo
-
-*   🔗 **LinkedIn:** [Neyser Estrada Pérez](https://www.linkedin.com/in/neyser-estrada-perez-5a6708394)
-*   ✉️ **Correo:** [estradaperezneyser@gmail.com](mailto:estradaperezneyser@gmail.com)
+> Estudiante de **Desarrollo de Software Multiplataforma** en la Universidad Tecnológica de la Selva.
+>
+> Actualmente realizo mis estadías profesionales en **Teknologix**, desarrollando soluciones empresariales para la automatización de procesos comerciales.
 
 ---
-> *"Al final la inteligencia no es la que crea, si no la que guía"*
+
+## 💡 Sobre mí
+
+Me apasiona construir software que resuelva problemas reales. Disfruto comprender cómo funcionan las cosas antes de implementarlas, descomponiendo cada problema hasta convertirlo en una solución clara y mantenible.
+
+Para mí, programar consiste en transformar ideas complejas en sistemas comprensibles. La lógica, la experimentación y el aprendizaje continuo son las herramientas que más disfruto utilizar durante el desarrollo.
+
+---
+
+## 🚀 Tecnologías
+
+### 💻 Lenguajes
+- PHP
+- Dart
+- C#
+- JavaScript
+- SQL
+
+### ⚙️ Frameworks
+- Laravel
+- Livewire
+- Flutter
+- Tailwind CSS
+
+### 🗄️ Bases de datos
+- PostgreSQL
+- MySQL
+- Firebird
+- SQLite
+- Supabase
+
+### 🛠️ Herramientas
+- Docker
+- Git & GitHub
+- Railway
+- Linux (Fedora / Ubuntu Server)
+- Tailscale
+
+---
+
+## 🚀 Proyectos Destacados
+
+### 🏢 RutX
+Sistema de preventa para vendedores en ruta conectado con Microsip ERP mediante un sincronizador desarrollado en C#. Incluye una aplicación móvil, un módulo web administrativo y funcionamiento offline.
+
+**Tecnologías**
+- Laravel
+- Flutter
+- Firebird
+- SQLite
+- C#
+- Docker
+
+---
+
+### 🏠 ArrendaOco
+Plataforma web y móvil para la administración y renta de inmuebles. Incluye geolocalización, gestión de contratos y administración de propiedades.
+
+**Tecnologías**
+- Laravel
+- Flutter
+- PostgreSQL
+
+---
+
+### 🛰️ Warey *(Proyecto personal)*
+Proyecto desarrollado por iniciativa propia para experimentar con telemetría, mapas interactivos y seguimiento de dispositivos GPS.
+
+**Tecnologías**
+- Laravel
+- Leaflet
+- PostGIS
+
+---
+
+## 🌱 Actualmente
+
+- 🏢 Desarrollando **RutX** durante mis estadías profesionales.
+- 📚 Aprendiendo más sobre arquitectura de software y sistemas distribuidos.
+- 📱 Mejorando aplicaciones **offline-first**.
+- 🤖 Explorando el uso responsable de Inteligencia Artificial aplicada al desarrollo de software.
+
+---
+
+## 🔬 Áreas de interés
+
+- Arquitectura de software
+- Desarrollo Backend
+- Bases de datos
+- Sistemas ERP
+- Sincronización de datos
+- Aplicaciones Offline First
+- Linux
+- Inteligencia Artificial
+
+---
+
+## 🎓 Certificaciones
+
+- **Vibe Coding: De forma responsable** — Udemy
+- **Cursor con Python: Desarrollo inteligente con IA** — Santander Open Academy
+- **Curador de datos** — Fundación Carlos Slim
+- **Python Programming Fundamentals** — Microsoft / Coursera
+- **Certificado de finalización en Python** — Santander Open Academy
+- **Bachillerato General con formación en TIC** — COBACH
+
+---
+
+## ☕ Más allá del código
+
+Cuando no estoy programando, disfruto escribir, leer y explorar nuevas ideas relacionadas con tecnología y desarrollo de software.
+
+También creo que una buena sesión de programación siempre mejora con una taza de café.
+
+---
+
+## 📊 GitHub
+
+<!-- Puedes reemplazar "TU_USUARIO" por tu usuario de GitHub -->
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=github_dark&hide_border=true"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=github_dark&hide_border=true"/>
+</p>
+
+---
+
+## 📫 Conecta conmigo
+
+- 💼 LinkedIn: https://www.linkedin.com/in/neyser-estrada-perez-5a6708394
+- 📧 estradaperezneyser@gmail.com
+
+---
+
+> *"Al final, la inteligencia no es la que crea, sino la que guía."*
