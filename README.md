@@ -124,10 +124,9 @@ También creo que una buena sesión de programación siempre mejora con una taza
 ## 📊 GitHub
 
 <!-- Puedes reemplazar "TU_USUARIO" por tu usuario de GitHub -->
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=estr05&show_icons=true&theme=github_dark&hide_border=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=estr05&layout=compact&theme=github_dark&hide_border=true"/>
-</p>
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=estr05&show_icons=true&theme=github_dark&hide_border=true)](https://github.com/estr05)
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=estr05&layout=compact&theme=github_dark&hide_border=true)](https://github.com/estr05)
 
 ---
 
